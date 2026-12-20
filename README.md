@@ -1,9 +1,9 @@
 <h1 align="center">👋, I'm a frontend developer</h1>
 
-- 📘 I'm currently learning everything about frontend development
-- 🧙 I'm a <a href="https://github.com/dheerajsinghnagdali/type-challenges">Typescript wizard</a>
-- 👀 I'm looking to collaborate on more open source projects
-- 🧠 I'm interested in **front-end development, Web Accessibility, Web Security, Design Systems, Technical Search Engine Optimization (SEO) & Web Performance**
+- 📘 Currently learning everything frontend
+- 🧙 <a href="https://github.com/dheerajsinghnagdali/type-challenges">Typescript wizard</a>
+- 👀 Looking to collaborate on more open source projects
+- 🧠 Interested in **frontend development, Web Accessibility, Web Security, Design Systems, Technical Search Engine Optimization (SEO) & Web Performance**
 - 📣 Ask me anything <a href="https://github.com/dheerajsinghnagdali/dheerajsinghnagdali/issues">here</a> related to **frontend development**
 - 📲 Connect with me via <a href="https://linkedin.com/in/dheerajsinghnagdali">Linkedin</a>
 
